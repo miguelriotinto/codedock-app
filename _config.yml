@@ -1,0 +1,6 @@
+title: Code[Dock]
+description: Your coding agents, in the notch.
+theme: jekyll-theme-primer
+exclude:
+  - README.md
+  - assets/readme
